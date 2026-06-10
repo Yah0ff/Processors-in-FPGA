@@ -1,0 +1,103 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+C:\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\trce.exe -intstyle ise -v 3 -s 3
+-n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr
+MULTICICLO.pcf -ucf PINES.ucf
+
+Design file:              MULTICICLO.ncd
+Physical constraint file: MULTICICLO.pcf
+Device,package,speed:     xc6slx16,csg324,C,-3 (PRODUCTION 1.23 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock Clk2
+------------+------------+------------+------------+------------+------------------+--------+
+            |Max Setup to|  Process   |Max Hold to |  Process   |                  | Clock  |
+Source      | clk (edge) |   Corner   | clk (edge) |   Corner   |Internal Clock(s) | Phase  |
+------------+------------+------------+------------+------------+------------------+--------+
+Rst2        |    3.969(R)|      SLOW  |   -1.120(R)|      FAST  |Clk2_BUFGP        |   0.000|
+------------+------------+------------+------------+------------+------------------+--------+
+
+Clock Clk2 to Pad
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+            |Max (slowest) clk|  Process   |Min (fastest) clk|  Process   |                  | Clock  |
+Destination |  (edge) to PAD  |   Corner   |  (edge) to PAD  |   Corner   |Internal Clock(s) | Phase  |
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+AN<0>       |         9.916(F)|      SLOW  |         5.231(F)|      FAST  |Clk2_BUFGP        |   0.000|
+AN<1>       |         9.887(F)|      SLOW  |         5.210(F)|      FAST  |Clk2_BUFGP        |   0.000|
+AN<2>       |         9.677(F)|      SLOW  |         4.994(F)|      FAST  |Clk2_BUFGP        |   0.000|
+AN<3>       |         9.648(F)|      SLOW  |         4.973(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<0>      |        11.476(F)|      SLOW  |         4.783(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<1>      |        10.391(F)|      SLOW  |         4.944(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<2>      |        11.583(F)|      SLOW  |         5.849(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<3>      |        11.533(F)|      SLOW  |         5.594(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<4>      |        10.688(F)|      SLOW  |         5.527(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<5>      |        10.799(F)|      SLOW  |         5.505(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<6>      |        11.783(F)|      SLOW  |         5.064(F)|      FAST  |Clk2_BUFGP        |   0.000|
+seg<7>      |         9.927(F)|      SLOW  |         5.060(F)|      FAST  |Clk2_BUFGP        |   0.000|
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+
+Clock to Setup on destination clock Clk2
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+Clk2           |    3.501|         |         |    3.657|
+---------------+---------+---------+---------+---------+
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+Selec2         |seg<0>         |   13.483|
+Selec2         |seg<1>         |   12.205|
+Selec2         |seg<2>         |   13.394|
+Selec2         |seg<3>         |   13.527|
+Selec2         |seg<4>         |   13.245|
+Selec2         |seg<5>         |   13.079|
+Selec2         |seg<6>         |   12.752|
+Selec2         |seg<7>         |   12.653|
+selec          |seg<0>         |   12.550|
+selec          |seg<1>         |   12.059|
+selec          |seg<2>         |   12.764|
+selec          |seg<3>         |   12.394|
+selec          |seg<4>         |   12.234|
+selec          |seg<5>         |   12.325|
+selec          |seg<6>         |   13.250|
+selec          |seg<7>         |   11.501|
+---------------+---------------+---------+
+
+
+Analysis completed Wed May 20 23:47:14 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 4611 MB
+
+
+

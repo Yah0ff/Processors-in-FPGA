@@ -1,0 +1,10 @@
+[Inputs]
+clk
+rst
+RD
+RxD
+[Outputs]
+DD
+FE
+=DRx[7:0]=
+[BiDir]

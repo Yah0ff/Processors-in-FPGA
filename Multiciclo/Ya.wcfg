@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO_isim_beh1.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="MULTICICLO" />
+            <top_module name="glbl" />
+            <top_module name="numeric_std" />
+            <top_module name="std_logic_1164" />
+            <top_module name="std_logic_arith" />
+            <top_module name="std_logic_signed" />
+            <top_module name="std_logic_unsigned" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="46" />
+   <wvobject fp_name="/MULTICICLO/Clk2" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">Clk2</obj_property>
+      <obj_property name="ObjectShortName">Clk2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/rst_PC" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rst_PC</obj_property>
+      <obj_property name="ObjectShortName">rst_PC</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/rxd" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">rxd</obj_property>
+      <obj_property name="ObjectShortName">rxd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/selec" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">selec</obj_property>
+      <obj_property name="ObjectShortName">selec</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/AN" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">AN[3:0]</obj_property>
+      <obj_property name="ObjectShortName">AN[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/leds" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">leds[7:0]</obj_property>
+      <obj_property name="ObjectShortName">leds[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/seg" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">seg[7:0]</obj_property>
+      <obj_property name="ObjectShortName">seg[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/A2" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">A2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A2[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/ce_prin" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">ce_prin</obj_property>
+      <obj_property name="ObjectShortName">ce_prin</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/Ct" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">Ct[19:0]</obj_property>
+      <obj_property name="ObjectShortName">Ct[19:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/DirWrAR" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">DirWrAR[4:0]</obj_property>
+      <obj_property name="ObjectShortName">DirWrAR[4:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/dwr" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">dwr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dwr[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/IM" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">IM[31:0]</obj_property>
+      <obj_property name="ObjectShortName">IM[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/MDR" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">MDR[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MDR[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/MemSal" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">MemSal[31:0]</obj_property>
+      <obj_property name="ObjectShortName">MemSal[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/Mem_Dat" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">Mem_Dat[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Mem_Dat[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/Mem_DIr" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">Mem_DIr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Mem_DIr[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/OPe" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">OPe[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OPe[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/OP1" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">OP1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OP1[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/OP2" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">OP2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">OP2[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/O_ALU" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">O_ALU[31:0]</obj_property>
+      <obj_property name="ObjectShortName">O_ALU[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/O_DIr" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">O_DIr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">O_DIr[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/O_Receptor" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">O_Receptor[7:0]</obj_property>
+      <obj_property name="ObjectShortName">O_Receptor[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/PC_leds" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">PC_leds[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PC_leds[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/Selec" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">Selec[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Selec[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_2" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_2[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_13" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_13[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_13[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_209" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_209[4:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_209[4:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_210" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_210[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_210[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_261" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_261[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_261[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_559" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_559[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_559[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_636" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_636</obj_property>
+      <obj_property name="ObjectShortName">XLXN_636</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_646" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_646</obj_property>
+      <obj_property name="ObjectShortName">XLXN_646</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_651" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_651</obj_property>
+      <obj_property name="ObjectShortName">XLXN_651</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_680" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_680[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_680[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_709" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_709</obj_property>
+      <obj_property name="ObjectShortName">XLXN_709</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_724" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_724</obj_property>
+      <obj_property name="ObjectShortName">XLXN_724</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_773" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_773[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_773[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_788" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_788[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_788[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_789" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_789[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_789[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_790" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_790[7:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_790[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_794" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_794</obj_property>
+      <obj_property name="ObjectShortName">XLXN_794</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_795" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_795[31:0]</obj_property>
+      <obj_property name="ObjectShortName">XLXN_795[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_797" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_797</obj_property>
+      <obj_property name="ObjectShortName">XLXN_797</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/XLXN_798" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">XLXN_798</obj_property>
+      <obj_property name="ObjectShortName">XLXN_798</obj_property>
+   </wvobject>
+   <wvobject fp_name="/MULTICICLO/zero" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">zero</obj_property>
+      <obj_property name="ObjectShortName">zero</obj_property>
+   </wvobject>
+</wave_config>

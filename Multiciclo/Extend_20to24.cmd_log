@@ -1,0 +1,2 @@
+vhdtdtfi -lib work oki.vhd -prj Multiciclo -o Extend_20to24.spl -module Extend_20to24 -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Extend_20to24.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Extend_20to24.sym 

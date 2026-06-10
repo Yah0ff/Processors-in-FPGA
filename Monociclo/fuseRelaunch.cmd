@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos_isim_beh.exe" -prj "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos_beh.prj" "work.CaminoDatos" 

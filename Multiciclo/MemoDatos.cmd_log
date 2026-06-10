@@ -1,0 +1,2 @@
+sch2sym -intstyle ise -family spartan6 -w -refsym MemoDatos D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.sch D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.sym 
+sch2sym -intstyle ise -family spartan6 -w -refsym MemoDatos D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.sch D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.sym 

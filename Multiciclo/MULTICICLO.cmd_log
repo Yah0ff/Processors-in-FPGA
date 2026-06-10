@@ -1,0 +1,117 @@
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 MULTICICLO.ngc MULTICICLO.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o MULTICICLO_map.ncd MULTICICLO.ngd MULTICICLO.pcf 
+par -w -intstyle ise -ol high -mt off MULTICICLO_map.ncd MULTICICLO.ncd MULTICICLO.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml MULTICICLO.twx MULTICICLO.ncd -o MULTICICLO.twr MULTICICLO.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 
+bitgen -intstyle ise -f MULTICICLO.ut MULTICICLO.ncd 

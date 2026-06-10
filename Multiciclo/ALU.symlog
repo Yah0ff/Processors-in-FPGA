@@ -1,0 +1,9 @@
+select figure at 186 -235 8
+move selection by -4 264
+select figure at 187 -120 8
+select figure at -139 -216 8
+select all in -139 -216 165 -132 -enclosed
+add rect -148 -120 -148 -116
+add rect -160 -132 -124 -72
+undo
+undo

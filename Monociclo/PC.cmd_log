@@ -1,0 +1,12 @@
+vhdtdtfi -lib work PC.vhd -prj Monociclo -o PC.spl -module PC -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 PC.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/PC.sym} 
+vhdtdtfi -lib work PC.vhd -prj Monociclo -o PC.spl -module PC -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 PC.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/PC.sym} 
+vhdtdtfi -lib work PC.vhd -prj Monociclo -o PC.spl -module PC -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 PC.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/PC.sym} 
+vhdtdtfi -lib work PC.vhd -prj Monociclo -o PC.spl -module PC -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 PC.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/PC.sym} 
+vhdtdtfi -lib work PC.vhd -prj Monociclo -o PC.spl -module PC -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 PC.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/PC.sym} 
+vhdtdtfi -lib work PC.vhd -prj Monociclo -o PC.spl -module PC -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 PC.spl D:/Documentos/MEOSIA/Segundo/AC/Monociclo/PC.sym 

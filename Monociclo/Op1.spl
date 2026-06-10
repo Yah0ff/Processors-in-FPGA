@@ -1,0 +1,7 @@
+[Inputs]
+Seleccion
+=Entrada0[31:0]=
+=Entrada1[4:0]=
+[Outputs]
+=Salida[31:0]=
+[BiDir]

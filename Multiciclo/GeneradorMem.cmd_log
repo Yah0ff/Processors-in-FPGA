@@ -1,0 +1,4 @@
+vhdtdtfi -lib work dsf.vhd -prj Multiciclo -o GeneradorMem.spl -module GeneradorMem -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w GeneradorMem.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/GeneradorMem.sym 
+vhdtdtfi -lib work dsf.vhd -prj Multiciclo -o GeneradorMem.spl -module GeneradorMem -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w GeneradorMem.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/GeneradorMem.sym 

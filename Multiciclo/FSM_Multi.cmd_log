@@ -1,0 +1,8 @@
+vhdtdtfi -lib work C:/My_Designs/FSM_Multi/FSM_Multi/compile/FSM_Multi.vhd -prj Multiciclo -o FSM_Multi.spl -module FSM_Multi -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 FSM_Multi.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/FSM_Multi.sym 
+vhdtdtfi -lib work C:/My_Designs/FSM_Multi/FSM_Multi/compile/FSM_Multi.vhd -prj Multiciclo -o FSM_Multi.spl -module FSM_Multi -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 FSM_Multi.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/FSM_Multi.sym 
+vhdtdtfi -lib work C:/My_Designs/FSM_Multi/FSM_Multi/compile/FSM_Multi.vhd -prj Multiciclo -o FSM_Multi.spl -module FSM_Multi -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w FSM_Multi.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/FSM_Multi.sym 
+vhdtdtfi -lib work C:/My_Designs/FSM_Multi/FSM_Multi/compile/FSM_Multi.vhd -prj Multiciclo -o FSM_Multi.spl -module FSM_Multi -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w FSM_Multi.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/FSM_Multi.sym 

@@ -1,0 +1,8 @@
+vhdtdtfi -lib work MEMGP.vhd -prj Multiciclo -o MemGPIO.spl -module MemGPIO -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w MemGPIO.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemGPIO.sym 
+vhdtdtfi -lib work MEMGP.vhd -prj Multiciclo -o MemGPIO.spl -module MemGPIO -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w MemGPIO.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemGPIO.sym 
+vhdtdtfi -lib work MEMGP.vhd -prj Multiciclo -o MemGPIO.spl -module MemGPIO -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w MemGPIO.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemGPIO.sym 
+vhdtdtfi -lib work MEMGP.vhd -prj Multiciclo -o MemGPIO.spl -module MemGPIO -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w MemGPIO.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemGPIO.sym 

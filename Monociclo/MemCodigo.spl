@@ -1,0 +1,10 @@
+[Inputs]
+clk
+en
+wr
+=addrrd[7:0]=
+=addrwr[7:0]=
+=din[31:0]=
+[Outputs]
+=dout[31:0]=
+[BiDir]

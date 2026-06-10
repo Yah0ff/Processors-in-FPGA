@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "unisims_ver" -lib "unimacro_ver" -lib "xilinxcorelib_ver" -lib "secureip" -o "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO_isim_beh.exe" -prj "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO_beh.prj" "work.MULTICICLO" "work.glbl" 

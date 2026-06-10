@@ -1,0 +1,14 @@
+[Inputs]
+cero
+=IM[31:26]=
+=IM_S[5:0]=
+[Outputs]
+Sel_rd
+Ar_wr
+Op1
+Mem_wr
+AR_data
+=Op2[1:0]=
+=PC_in[1:0]=
+=ALU_ctr[2:0]=
+[BiDir]

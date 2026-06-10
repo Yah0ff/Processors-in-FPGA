@@ -1,0 +1,42 @@
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 
+xst -intstyle ise -ifn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.xst" -ofn "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc PINES.ucf -p xc6slx16-csg324-3 CaminoDatos.ngc CaminoDatos.ngd  
+map -intstyle ise -p xc6slx16-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o CaminoDatos_map.ncd CaminoDatos.ngd CaminoDatos.pcf 
+par -w -intstyle ise -ol high -mt off CaminoDatos_map.ncd CaminoDatos.ncd CaminoDatos.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml CaminoDatos.twx CaminoDatos.ncd -o CaminoDatos.twr CaminoDatos.pcf -ucf PINES.ucf 
+bitgen -intstyle ise -f CaminoDatos.ut CaminoDatos.ncd 

@@ -1,0 +1,92 @@
+Running: C:\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -intstyle ise -incremental -lib unisims_ver -lib unimacro_ver -lib xilinxcorelib_ver -lib secureip -o D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO_isim_beh.exe -prj D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO_beh.prj work.MULTICICLO work.glbl 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 12
+Turning on mult-threading, number of parallel sub-compilation jobs: 24 
+Determining compilation order of HDL files
+Analyzing Verilog file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.vf" into library work
+Analyzing Verilog file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux_dwr.vf" into library work
+Analyzing Verilog file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux_addRd.vf" into library work
+Analyzing Verilog file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mem.vf" into library work
+Analyzing Verilog file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.vf" into library work
+Analyzing Verilog file "C:/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MV2.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/dsf.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/DecGenMem.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Dat.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/bfr.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MUX_2_1_32b.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MuxSAlMem.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux7.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemPila.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MEMGP.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemCodigo.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Deco.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/../PruebaSinActive/Receptor.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/PC.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MUX_8_1_32bits.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MDR.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/IR.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/FSM_DIR.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/EXTENSION_DE_SIGNO.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/ext.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/DESPLAZAMIENTO.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/DCMF.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/CONTROL_DISPLAY.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/B.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/ARCHIVO_DE_REGISTROS.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/ALU_out.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/ALU.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/A.vhd" into library work
+Parsing VHDL file "C:/My_Designs/FSM_Multi/FSM_Multi/compile/FSM_Multi.vhd" into library work
+Starting static elaboration
+Completed static elaboration
+Compiling module OR2
+Compiling module MemoDatos_MUSER_MULTICICLO
+Compiling module Mem_MUSER_MULTICICLO
+Compiling module INV
+Compiling module Mux_dwr_MUSER_MULTICICLO
+Compiling module Mux_addRd_MUSER_MULTICICLO
+Compiling module MULTICICLO
+Compiling module glbl
+Compiling package standard
+Compiling package std_logic_1164
+Compiling package std_logic_arith
+Compiling package std_logic_unsigned
+Compiling architecture behavioral of entity ARCHIVO_DE_REGISTROS [archivo_de_registros_default]
+Compiling architecture behavioral of entity A [a_default]
+Compiling architecture behavioral of entity B [b_default]
+Compiling architecture behavioral of entity MUX_2_1_5b [mux_2_1_5b_default]
+Compiling architecture behavioral of entity MUX_2_1_32b [mux_2_1_32b_default]
+Compiling package numeric_std
+Compiling architecture behavioral of entity ALU [alu_default]
+Compiling architecture behavioral of entity ALU_out [alu_out_default]
+Compiling architecture behavioral of entity MUX_8_1_32bits [mux_8_1_32bits_default]
+Compiling architecture behavioral of entity MDR [mdr_default]
+Compiling architecture behavioral of entity IR [ir_default]
+Compiling architecture behavioral of entity PC [pc_default]
+Compiling architecture behavioral of entity EXTENSION_DE_SIGNO [extension_de_signo_default]
+Compiling architecture behavioral of entity DESPLAZAMIENTO [desplazamiento_default]
+Compiling architecture behavioral of entity CONTROL_DISPLAY [control_display_default]
+Compiling architecture behavioral of entity Receptor [receptor_default]
+Compiling package std_logic_signed
+Compiling architecture fsm_dir of entity FSM_Dir [fsm_dir_default]
+Compiling architecture fsm_multi of entity FSM_Multi [fsm_multi_default]
+Compiling architecture behavioral of entity MemCodigo [memcodigo_default]
+Compiling architecture behavioral of entity DecodificadorMem [decodificadormem_default]
+Compiling architecture behavioral of entity MuxDecoMem [muxdecomem_default]
+Compiling architecture behavioral of entity MemStack [memstack_default]
+Compiling architecture behavioral of entity MemByte [membyte_default]
+Compiling architecture behavioral of entity GeneradorMem [generadormem_default]
+Compiling architecture behavioral of entity DecoByteSel [decobytesel_default]
+Compiling architecture behavioral of entity DecoStore [decostore_default]
+Compiling architecture behavioral of entity GeneradorStore [generadorstore_default]
+Compiling architecture behavioral of entity MemGPIO [memgpio_default]
+Compiling architecture behavioral of entity Ext8to32 [ext8to32_default]
+Compiling architecture behavioral of entity DivisorReloj [divisorreloj_default]
+Time Resolution for simulation is 1ps.
+Waiting for 1 sub-compilation(s) to finish...
+Compiled 64 VHDL Units
+Compiled 8 Verilog Units
+Built simulation executable D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO_isim_beh.exe
+Fuse Memory Usage: 42960 KB
+Fuse CPU Usage: 7015 ms

@@ -1,0 +1,28 @@
+Command line:
+   CaminoDatos_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  49337
+
+Fri May 29 22:59:35 2026
+
+
+ Elaboration Time: 0.15625 sec
+
+ Current Memory Usage: 5198.23 Meg
+
+ Total Signals          : 277
+ Total Nets             : 37269
+ Total Signal Drivers   : 130
+ Total Blocks           : 32
+ Total Primitive Blocks : 31
+ Total Processes        : 88
+ Total Traceable Variables  : 18
+ Total Scalar Nets and Variables : 37773
+
+ Total Simulation Time: 0.1875 sec
+
+ Current Memory Usage: 5198.23 Meg
+
+Fri May 29 22:59:43 2026
+

@@ -1,0 +1,5 @@
+[Inputs]
+=Entrada[25:0]=
+[Outputs]
+=Salida[27:0]=
+[BiDir]

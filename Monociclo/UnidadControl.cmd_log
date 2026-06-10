@@ -1,0 +1,10 @@
+vhdtdtfi -lib work UnidadControl.vhd -prj Monociclo -o UnidadControl.spl -module UnidadControl -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 UnidadControl.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/UnidadControl.sym} 
+vhdtdtfi -lib work UnidadControl.vhd -prj Monociclo -o UnidadControl.spl -module UnidadControl -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 UnidadControl.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/UnidadControl.sym} 
+vhdtdtfi -lib work UnidadControl.vhd -prj Monociclo -o UnidadControl.spl -module UnidadControl -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 UnidadControl.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/UnidadControl.sym} 
+vhdtdtfi -lib work UnidadControl.vhd -prj Monociclo -o UnidadControl.spl -module UnidadControl -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 UnidadControl.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/UnidadControl.sym} 
+vhdtdtfi -lib work UnidadControl.vhd -prj Monociclo -o UnidadControl.spl -module UnidadControl -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 UnidadControl.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/UnidadControl.sym} 

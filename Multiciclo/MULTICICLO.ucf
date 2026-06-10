@@ -1,0 +1,52 @@
+
+# PlanAhead Generated physical constraints 
+
+NET "clk" LOC = B8;
+#NET "rst" LOC = B18;
+NET "rxd" LOC = U6;
+#NET "we" LOC = R4; # No enciende
+#NET "rst_Pi" LOC = F4; # 1 Mientras recibe, 0 cuando deja de recibir
+#NET "dir[0]" LOC = J14;
+#NET "dir[1]" LOC = J15;
+#NET "dir[2]" LOC = K15;
+#NET "dir[3]" LOC = K14;
+#NET "dir[4]" LOC = E17;
+#NET "dir[5]" LOC = T15;
+
+NET "ce_prin" LOC = R17;
+
+NET "AN[0]" LOC = F17;
+NET "AN[1]" LOC = H17;
+NET "AN[2]" LOC = C18;
+NET "AN[3]" LOC = F15;
+
+NET "seg[0]" LOC = C17;
+NET "seg[1]" LOC = H14;
+NET "seg[2]" LOC = J17;
+NET "seg[3]" LOC = G14;
+NET "seg[4]" LOC = D16;
+NET "seg[5]" LOC = D17;
+NET "seg[6]" LOC = F18;
+NET "seg[7]" LOC = L18;
+
+NET "s[0]" LOC = G18;
+NET "s[1]" LOC = H18;
+NET "s[2]" LOC = K18;
+NET "s[3]" LOC = K17;
+NET "s[4]" LOC = L14;
+#NET "s[5]" LOC = L13;
+
+NET "rst_UC" LOC = H13;
+NET "rst_uart" LOC = E18 ;
+
+NET "leds[0]" LOC = J14;
+NET "leds[1]" LOC = J15;
+NET "leds[2]" LOC = K15;
+NET "leds[3]" LOC = K14;
+NET "leds[4]" LOC = E17;
+
+NET "switch" LOC = N17;
+NET "rst_PC" LOC = D18;
+
+NET "zero" LOC = R4;
+

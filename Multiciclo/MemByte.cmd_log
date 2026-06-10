@@ -1,0 +1,2 @@
+vhdtdtfi -lib work MV2.vhd -prj Multiciclo -o MemByte.spl -module MemByte -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 -w MemByte.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemByte.sym 

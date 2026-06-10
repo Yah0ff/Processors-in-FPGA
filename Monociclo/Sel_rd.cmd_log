@@ -1,0 +1,6 @@
+vhdtdtfi -lib work Sel_rd.vhd -prj Monociclo -o Sel_rd.spl -module Sel_rd -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Sel_rd.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/Sel_rd.sym} 
+vhdtdtfi -lib work Sel_rd.vhd -prj Monociclo -o Sel_rd.spl -module Sel_rd -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Sel_rd.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/Sel_rd.sym} 
+vhdtdtfi -lib work Sel_rd.vhd -prj Monociclo -o Sel_rd.spl -module Sel_rd -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Sel_rd.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/Sel_rd.sym} 

@@ -1,0 +1,111 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : MemoDatos.vf
+// /___/   /\     Timestamp : 05/20/2026 20:42:44
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.vf -w D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoDatos.sch
+//Design Name: MemoDatos
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module MemoDatos(addrrd, 
+                 addrwr, 
+                 Clk, 
+                 Din, 
+                 En, 
+                 LoadSel, 
+                 StoreSel, 
+                 we, 
+                 dout);
+
+    input [7:0] addrrd;
+    input [7:0] addrwr;
+    input Clk;
+    input [31:0] Din;
+    input En;
+    input [2:0] LoadSel;
+    input [2:0] StoreSel;
+    input we;
+   output [31:0] dout;
+   
+   wire A;
+   wire B;
+   wire C;
+   wire D;
+   wire [7:0] Di1;
+   wire [7:0] Di2;
+   wire [7:0] Di3;
+   wire [7:0] Di8;
+   wire [7:0] XLXN_3;
+   wire [7:0] XLXN_4;
+   wire [7:0] XLXN_5;
+   wire [7:0] XLXN_6;
+   wire [2:0] XLXN_7;
+   
+   MemByte  XLXI_1 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di1[7:0]), 
+                   .en(En), 
+                   .wr(A), 
+                   .dout(XLXN_3[7:0]));
+   MemByte  XLXI_2 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di2[7:0]), 
+                   .en(En), 
+                   .wr(B), 
+                   .dout(XLXN_4[7:0]));
+   MemByte  XLXI_3 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di3[7:0]), 
+                   .en(En), 
+                   .wr(C), 
+                   .dout(XLXN_5[7:0]));
+   MemByte  XLXI_4 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di8[7:0]), 
+                   .en(En), 
+                   .wr(D), 
+                   .dout(XLXN_6[7:0]));
+   GeneradorMem  XLXI_8 (.Mem1(XLXN_3[7:0]), 
+                        .Mem2(XLXN_4[7:0]), 
+                        .Mem3(XLXN_5[7:0]), 
+                        .Mem4(XLXN_6[7:0]), 
+                        .sel(XLXN_7[2:0]), 
+                        .sign_ext(), 
+                        .DataOut(dout[31:0]));
+   DecoByteSel  XLXI_9 (.AddrLow(addrrd[1:0]), 
+                       .LoadSel(LoadSel[2:0]), 
+                       .ByteSel(XLXN_7[2:0]));
+   DecoStore  XLXI_10 (.AddrLow(addrwr[1:0]), 
+                      .StoreSel(StoreSel[2:0]), 
+                      .we(we), 
+                      .S0(A), 
+                      .S1(B), 
+                      .S2(C), 
+                      .S3(D));
+   GeneradorStore  XLXI_11 (.A(A), 
+                           .B(B), 
+                           .C(C), 
+                           .D(D), 
+                           .DataIn(Din[31:0]), 
+                           .M1(Di8[7:0]), 
+                           .M2(Di3[7:0]), 
+                           .M3(Di2[7:0]), 
+                           .M4(Di1[7:0]));
+endmodule

@@ -1,0 +1,2 @@
+vhdtdtfi -lib work DesplExtSign.vhd -prj Monociclo -o DesplExtSign.spl -module DesplExtSign -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 DesplExtSign.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/DesplExtSign.sym} 

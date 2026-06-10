@@ -1,0 +1,2 @@
+vhdtdtfi -lib work CONTROL_DISPLAY.vhd -prj Monociclo -o CONTROL_DISPLAY.spl -module CONTROL_DISPLAY -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 CONTROL_DISPLAY.spl D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CONTROL_DISPLAY.sym 

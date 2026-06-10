@@ -1,0 +1,2 @@
+vhdtdtfi -lib work MUX_2_1_32b.vhd -prj Monociclo -o MUX_2_1_32b.spl -module MUX_2_1_32b -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 MUX_2_1_32b.spl D:/Documentos/MEOSIA/Segundo/AC/Monociclo/MUX_2_1_32b.sym 

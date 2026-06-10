@@ -1,0 +1,11 @@
+[Inputs]
+seleccion
+clk
+=AddrR1[4:0]=
+=AddrR2[4:0]=
+=AddrRd[4:0]=
+=datoWr[31:0]=
+[Outputs]
+=R1[31:0]=
+=R2[31:0]=
+[BiDir]

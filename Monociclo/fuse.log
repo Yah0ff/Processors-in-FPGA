@@ -1,0 +1,72 @@
+Running: C:\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\fuse.exe -intstyle ise -incremental -lib secureip -o D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos_isim_beh.exe -prj D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos_beh.prj work.CaminoDatos 
+ISim P.20131013 (signature 0x7708f090)
+Number of CPUs detected in this system: 12
+Turning on mult-threading, number of parallel sub-compilation jobs: 24 
+Determining compilation order of HDL files
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/UnidadControl.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/Uni.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/SumadorPC4.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/SumadorPC.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/Sel_rd.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/Receptor.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/qwe.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/PC_in.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/PC.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/Op2.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/Op1.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/MUX_2_1_32b.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/MemDatos.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/MemCodigo.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/FSM_Dir.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/ExtSigno.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/DesplJ.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/DesplExtSign.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/DCM2.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CONTROL_DISPLAY.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/aux_J.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/AR_data.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/ArchivoReg.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/ALU.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/A.vhd" into library work
+Parsing VHDL file "D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos.vhf" into library work
+Starting static elaboration
+Completed static elaboration
+Compiling package standard
+Compiling package std_logic_1164
+Compiling package numeric_std
+Compiling package vcomponents
+Compiling package std_logic_arith
+Compiling package std_logic_unsigned
+Compiling package std_logic_signed
+Compiling architecture behavioral of entity UnidadControl [unidadcontrol_default]
+Compiling architecture behavioral of entity ArchivoReg [archivoreg_default]
+Compiling architecture behavioral of entity MemCodigo [\MemCodigo(8)\]
+Compiling architecture behavioral of entity Sel_rd [sel_rd_default]
+Compiling architecture behavioral of entity Op1 [op1_default]
+Compiling architecture behavioral of entity Op2 [op2_default]
+Compiling architecture behavioral of entity ExtSigno [extsigno_default]
+Compiling architecture behavioral of entity ALU [alu_default]
+Compiling architecture behavioral of entity MemDatos [\MemDatos(10)\]
+Compiling architecture behavioral of entity AR_data [ar_data_default]
+Compiling architecture behavioral of entity PC_in [pc_in_default]
+Compiling architecture behavioral of entity SumadorPC [sumadorpc_default]
+Compiling architecture behavioral of entity DesplExtSign [desplextsign_default]
+Compiling architecture behavioral of entity aux_J [aux_j_default]
+Compiling architecture behavioral of entity DesplJ [desplj_default]
+Compiling architecture behavioral of entity SumadorPC4 [sumadorpc4_default]
+Compiling architecture behavioral of entity Receptor [receptor_default]
+Compiling architecture fsm_dir of entity FSM_Dir [fsm_dir_default]
+Compiling architecture behavioral of entity PC [pc_default]
+Compiling architecture behavioral of entity ExtractorShamt [extractorshamt_default]
+Compiling architecture behavioral of entity DivisorReloj [divisorreloj_default]
+Compiling architecture behavioral of entity CONTROL_DISPLAY [control_display_default]
+Compiling architecture behavioral of entity UnidorBytes [unidorbytes_default]
+Compiling architecture behavioral of entity MUX_2_1_32b [mux_2_1_32b_default]
+Compiling architecture behavioral of entity A [a_default]
+Compiling architecture behavioral of entity caminodatos
+Time Resolution for simulation is 1ps.
+Waiting for 9 sub-compilation(s) to finish...
+Compiled 58 VHDL Units
+Built simulation executable D:/Documentos/MEOSIA/Segundo/AC/Monociclo/CaminoDatos_isim_beh.exe
+Fuse Memory Usage: 55340 KB
+Fuse CPU Usage: 1061 ms

@@ -1,0 +1,38 @@
+
+# PlanAhead Generated physical constraints 
+
+NET "AN[0]" LOC = N16;
+NET "AN[1]" LOC = N15;
+NET "AN[2]" LOC = P18;
+NET "AN[3]" LOC = P17;
+NET "SEG[7]" LOC = T17;
+NET "SEG[6]" LOC = T18;
+NET "SEG[5]" LOC = U17;
+NET "SEG[4]" LOC = U18;
+NET "SEG[3]" LOC = M14;
+NET "SEG[2]" LOC = N14;
+NET "SEG[1]" LOC = L14;
+NET "SEG[0]" LOC = M13;
+NET "rxd" LOC = N17;
+#NET "rxd" LOC = T12;
+NET "clk" LOC = V10;
+NET "rst" LOC = B8;
+#NET "test2" LOC = C4;
+NET "rst_PC" LOC = D9;
+NET "LED[7]" LOC = T11;
+NET "LED[6]" LOC = R11;
+NET "LED[5]" LOC = N11;
+NET "LED[4]" LOC = M11;
+NET "LED[3]" LOC = V15;
+NET "LED[2]" LOC = U15;
+NET "LED[1]" LOC = V16;
+NET "LED[0]" LOC = U16;
+
+NET "SWT[0]" LOC = T10;
+NET "SWT[1]" LOC = T9;
+NET "SWT[2]" LOC = V9;
+NET "SWT[3]" LOC = M8;
+NET "SWT[4]" LOC = N8;
+NET "SWT[5]" LOC = U8;
+NET "SWT[6]" LOC = V8;
+NET "SWT[7]" LOC = T5;

@@ -1,0 +1,4 @@
+vhdtdtfi -lib work ExtSigno.vhd -prj Monociclo -o ExtSigno.spl -module ExtSigno -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 ExtSigno.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/ExtSigno.sym} 
+vhdtdtfi -lib work ExtSigno.vhd -prj Monociclo -o ExtSigno.spl -module ExtSigno -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 ExtSigno.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/ExtSigno.sym} 

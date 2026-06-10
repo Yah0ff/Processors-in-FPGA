@@ -1,0 +1,47 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Mux_addRd.vf
+// /___/   /\     Timestamp : 05/20/2026 20:42:44
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux_addRd.vf -w D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux_addRd.sch
+//Design Name: Mux_addRd
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Mux_addRd(IN0, 
+                 IN1, 
+                 Sel1, 
+                 Sel2, 
+                 OUTM);
+
+    input [4:0] IN0;
+    input [4:0] IN1;
+    input Sel1;
+    input Sel2;
+   output [4:0] OUTM;
+   
+   wire [4:0] XLXN_13;
+   wire [4:0] XLXN_16;
+   
+   assign XLXN_16 = 5'b11111;
+   MUX_2_1_5b  XLXI_5 (.IN0(IN0[4:0]), 
+                      .IN1(IN1[4:0]), 
+                      .sel(Sel1), 
+                      .OUT1(XLXN_13[4:0]));
+   MUX_2_1_5b  XLXI_6 (.IN0(XLXN_13[4:0]), 
+                      .IN1(XLXN_16[4:0]), 
+                      .sel(Sel2), 
+                      .OUT1(OUTM[4:0]));
+endmodule

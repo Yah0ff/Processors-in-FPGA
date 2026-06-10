@@ -1,0 +1,2 @@
+vhdtdtfi -lib work MUX_8_1_32bits.vhd -prj Multiciclo -o MUX_8_1_32bits.spl -module MUX_8_1_32bits -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 MUX_8_1_32bits.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MUX_8_1_32bits.sym 

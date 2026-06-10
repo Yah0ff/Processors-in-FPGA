@@ -1,0 +1,2 @@
+vhdtdtfi -lib work ../PruebaSinActive/Receptor.vhd -prj Multiciclo -o Receptor.spl -module Receptor -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Receptor.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Receptor.sym 

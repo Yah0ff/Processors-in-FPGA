@@ -1,0 +1,47 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : Mux_dwr.vf
+// /___/   /\     Timestamp : 05/20/2026 20:42:43
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux_dwr.vf -w D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/Mux_dwr.sch
+//Design Name: Mux_dwr
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Mux_dwr(IN0, 
+               IN1, 
+               IN2, 
+               Sel1, 
+               Sel2, 
+               OUTM);
+
+    input [31:0] IN0;
+    input [31:0] IN1;
+    input [31:0] IN2;
+    input Sel1;
+    input Sel2;
+   output [31:0] OUTM;
+   
+   wire [31:0] XLXN_1;
+   
+   MUX_2_1_32b  XLXI_10 (.IN0(IN0[31:0]), 
+                        .IN1(IN1[31:0]), 
+                        .sel(Sel1), 
+                        .OUT1(XLXN_1[31:0]));
+   MUX_2_1_32b  XLXI_11 (.IN0(IN2[31:0]), 
+                        .IN1(XLXN_1[31:0]), 
+                        .sel(Sel2), 
+                        .OUT1(OUTM[31:0]));
+endmodule

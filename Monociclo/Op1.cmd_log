@@ -1,0 +1,6 @@
+vhdtdtfi -lib work Op1.vhd -prj Monociclo -o Op1.spl -module Op1 -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Op1.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/Op1.sym} 
+vhdtdtfi -lib work Op1.vhd -prj Monociclo -o Op1.spl -module Op1 -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Op1.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/Op1.sym} 
+vhdtdtfi -lib work Op1.vhd -prj Monociclo -o Op1.spl -module Op1 -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 Op1.spl {C:/Users/Nesti/Documents/Segundo Semestre/Arq/Monociclo/Op1.sym} 

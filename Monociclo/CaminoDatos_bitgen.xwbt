@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=D:\Documentos\MEOSIA\Segundo\AC\Monociclo\CaminoDatos.ncd
+OUTFILE=D:\Documentos\MEOSIA\Segundo\AC\Monociclo\CaminoDatos.bit
+FAMILY=Spartan6
+PART=xc6slx16-3csg324
+WORKINGDIR=D:\Documentos\MEOSIA\Segundo\AC\Monociclo
+LICENSE=WebPack
+USER_INFO=__0_0_0

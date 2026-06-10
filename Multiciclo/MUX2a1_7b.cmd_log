@@ -1,0 +1,2 @@
+vhdtdtfi -lib work MUX.vhd -prj Multiciclo -o MUX2a1_7b.spl -module MUX2a1_7b -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 MUX2a1_7b.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MUX2a1_7b.sym 

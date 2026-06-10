@@ -1,0 +1,8 @@
+[Inputs]
+clk
+seleccion
+=addr[9:0]=
+=dato[31:0]=
+[Outputs]
+=dout[31:0]=
+[BiDir]

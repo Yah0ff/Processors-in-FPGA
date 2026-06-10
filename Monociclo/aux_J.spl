@@ -1,0 +1,6 @@
+[Inputs]
+=PC_J1[3:0]=
+=PC_J2[27:0]=
+[Outputs]
+=salida[31:0]=
+[BiDir]

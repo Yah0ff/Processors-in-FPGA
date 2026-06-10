@@ -1,0 +1,5 @@
+[Inputs]
+=a[15:0]=
+[Outputs]
+=b[31:0]=
+[BiDir]

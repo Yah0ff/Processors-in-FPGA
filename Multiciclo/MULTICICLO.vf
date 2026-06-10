@@ -1,0 +1,494 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : MULTICICLO.vf
+// /___/   /\     Timestamp : 05/20/2026 20:42:42
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.vf -w D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MULTICICLO.sch
+//Design Name: MULTICICLO
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module Mux_addRd_MUSER_MULTICICLO(IN0, 
+                                  IN1, 
+                                  Sel1, 
+                                  Sel2, 
+                                  OUTM);
+
+    input [4:0] IN0;
+    input [4:0] IN1;
+    input Sel1;
+    input Sel2;
+   output [4:0] OUTM;
+   
+   wire [4:0] XLXN_13;
+   wire [4:0] XLXN_16;
+   
+   assign XLXN_16 = 5'b11111;
+   MUX_2_1_5b  XLXI_5 (.IN0(IN0[4:0]), 
+                      .IN1(IN1[4:0]), 
+                      .sel(Sel1), 
+                      .OUT1(XLXN_13[4:0]));
+   MUX_2_1_5b  XLXI_6 (.IN0(XLXN_13[4:0]), 
+                      .IN1(XLXN_16[4:0]), 
+                      .sel(Sel2), 
+                      .OUT1(OUTM[4:0]));
+endmodule
+`timescale 1ns / 1ps
+
+module Mux_dwr_MUSER_MULTICICLO(IN0, 
+                                IN1, 
+                                IN2, 
+                                Sel1, 
+                                Sel2, 
+                                OUTM);
+
+    input [31:0] IN0;
+    input [31:0] IN1;
+    input [31:0] IN2;
+    input Sel1;
+    input Sel2;
+   output [31:0] OUTM;
+   
+   wire [31:0] XLXN_1;
+   
+   MUX_2_1_32b  XLXI_10 (.IN0(IN0[31:0]), 
+                        .IN1(IN1[31:0]), 
+                        .sel(Sel1), 
+                        .OUT1(XLXN_1[31:0]));
+   MUX_2_1_32b  XLXI_11 (.IN0(IN2[31:0]), 
+                        .IN1(XLXN_1[31:0]), 
+                        .sel(Sel2), 
+                        .OUT1(OUTM[31:0]));
+endmodule
+`timescale 1ns / 1ps
+
+module MemoDatos_MUSER_MULTICICLO(addrrd, 
+                                  addrwr, 
+                                  Clk, 
+                                  Din, 
+                                  En, 
+                                  LoadSel, 
+                                  StoreSel, 
+                                  we, 
+                                  dout);
+
+    input [7:0] addrrd;
+    input [7:0] addrwr;
+    input Clk;
+    input [31:0] Din;
+    input En;
+    input [2:0] LoadSel;
+    input [2:0] StoreSel;
+    input we;
+   output [31:0] dout;
+   
+   wire A;
+   wire B;
+   wire C;
+   wire D;
+   wire [7:0] Di1;
+   wire [7:0] Di2;
+   wire [7:0] Di3;
+   wire [7:0] Di8;
+   wire [7:0] XLXN_3;
+   wire [7:0] XLXN_4;
+   wire [7:0] XLXN_5;
+   wire [7:0] XLXN_6;
+   wire [2:0] XLXN_7;
+   
+   MemByte  XLXI_1 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di1[7:0]), 
+                   .en(En), 
+                   .wr(A), 
+                   .dout(XLXN_3[7:0]));
+   MemByte  XLXI_2 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di2[7:0]), 
+                   .en(En), 
+                   .wr(B), 
+                   .dout(XLXN_4[7:0]));
+   MemByte  XLXI_3 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di3[7:0]), 
+                   .en(En), 
+                   .wr(C), 
+                   .dout(XLXN_5[7:0]));
+   MemByte  XLXI_4 (.addrrd(addrrd[7:0]), 
+                   .addrwr(addrwr[7:0]), 
+                   .clk(Clk), 
+                   .din(Di8[7:0]), 
+                   .en(En), 
+                   .wr(D), 
+                   .dout(XLXN_6[7:0]));
+   GeneradorMem  XLXI_8 (.Mem1(XLXN_3[7:0]), 
+                        .Mem2(XLXN_4[7:0]), 
+                        .Mem3(XLXN_5[7:0]), 
+                        .Mem4(XLXN_6[7:0]), 
+                        .sel(XLXN_7[2:0]), 
+                        .sign_ext(), 
+                        .DataOut(dout[31:0]));
+   DecoByteSel  XLXI_9 (.AddrLow(addrrd[1:0]), 
+                       .LoadSel(LoadSel[2:0]), 
+                       .ByteSel(XLXN_7[2:0]));
+   DecoStore  XLXI_10 (.AddrLow(addrwr[1:0]), 
+                      .StoreSel(StoreSel[2:0]), 
+                      .we(we), 
+                      .S0(A), 
+                      .S1(B), 
+                      .S2(C), 
+                      .S3(D));
+   GeneradorStore  XLXI_11 (.A(A), 
+                           .B(B), 
+                           .C(C), 
+                           .D(D), 
+                           .DataIn(Din[31:0]), 
+                           .M1(Di8[7:0]), 
+                           .M2(Di3[7:0]), 
+                           .M3(Di2[7:0]), 
+                           .M4(Di1[7:0]));
+endmodule
+`timescale 1ns / 1ps
+
+module Mem_MUSER_MULTICICLO(addrrd, 
+                            addrwr, 
+                            CLK, 
+                            CtrlDat, 
+                            Din, 
+                            we, 
+                            Dout, 
+                            GPIO1, 
+                            GPIO2, 
+                            GPIO3, 
+                            GPIO4);
+
+    input [31:0] addrrd;
+    input [31:0] addrwr;
+    input CLK;
+    input [5:0] CtrlDat;
+    input [31:0] Din;
+    input we;
+   output [31:0] Dout;
+    inout GPIO1;
+    inout GPIO2;
+    inout GPIO3;
+    inout GPIO4;
+   
+   wire en;
+   wire wr;
+   wire XLXN_23;
+   wire [31:0] XLXN_30;
+   wire XLXN_33;
+   wire [31:0] XLXN_40;
+   wire [31:0] XLXN_43;
+   wire XLXN_77;
+   wire [7:0] XLXN_79;
+   wire [7:0] XLXN_80;
+   wire [31:0] XLXN_81;
+   wire XLXN_82;
+   
+   assign en = 1;
+   assign XLXN_82 = 0;
+   MemCodigo  XLXI_4 (.addrrd(XLXN_79[7:0]), 
+                     .addrwr(XLXN_80[7:0]), 
+                     .clk(CLK), 
+                     .din(Din[31:0]), 
+                     .en(en), 
+                     .wr(XLXN_23), 
+                     .dout(XLXN_43[31:0]));
+   DecodificadorMem  XLXI_8 (.dir(addrwr[31:0]), 
+                            .we_in(we), 
+                            .dir_out(XLXN_80[7:0]), 
+                            .we_code(XLXN_23), 
+                            .we_data(wr), 
+                            .we_gpio(XLXN_77), 
+                            .we_stack(XLXN_33));
+   MuxDecoMem  XLXI_15 (.dir(addrrd[31:0]), 
+                       .mem_code(XLXN_43[31:0]), 
+                       .mem_data(XLXN_30[31:0]), 
+                       .mem_gpio(XLXN_81[31:0]), 
+                       .mem_stack(XLXN_40[31:0]), 
+                       .data_out(Dout[31:0]), 
+                       .dir_out(XLXN_79[7:0]));
+   MemStack  XLXI_16 (.addrrd(XLXN_79[7:0]), 
+                     .addrwr(XLXN_80[7:0]), 
+                     .clk(CLK), 
+                     .din(Din[31:0]), 
+                     .en(en), 
+                     .wr(XLXN_33), 
+                     .dout(XLXN_40[31:0]));
+   MemoDatos_MUSER_MULTICICLO  XLXI_17 (.addrrd(XLXN_79[7:0]), 
+                                       .addrwr(XLXN_80[7:0]), 
+                                       .Clk(CLK), 
+                                       .Din(Din[31:0]), 
+                                       .En(en), 
+                                       .LoadSel(CtrlDat[5:3]), 
+                                       .StoreSel(CtrlDat[2:0]), 
+                                       .we(wr), 
+                                       .dout(XLXN_30[31:0]));
+   MemGPIO  XLXI_24 (.addrrd(XLXN_79[7:0]), 
+                    .addrwr(XLXN_80[7:0]), 
+                    .clk(CLK), 
+                    .din(Din[31:0]), 
+                    .en(en), 
+                    .rst(XLXN_82), 
+                    .wr(XLXN_77), 
+                    .dout(XLXN_81[31:0]), 
+                    .gpio0(GPIO1), 
+                    .gpio1(GPIO2), 
+                    .gpio2(GPIO3), 
+                    .gpio3(GPIO4));
+endmodule
+`timescale 1ns / 1ps
+
+module MULTICICLO(Clk2, 
+                  rst_PC, 
+                  Rst2, 
+                  rxd, 
+                  selec, 
+                  Selec2, 
+                  AN, 
+                  leds, 
+                  seg, 
+                  GPIO1, 
+                  GPIO2, 
+                  GPIO3, 
+                  GPIO4);
+
+    input Clk2;
+    input rst_PC;
+    input Rst2;
+    input rxd;
+    input selec;
+    input Selec2;
+   output [3:0] AN;
+   output [7:0] leds;
+   output [7:0] seg;
+    inout GPIO1;
+    inout GPIO2;
+    inout GPIO3;
+    inout GPIO4;
+   
+   wire [31:0] addrrd;
+   wire [31:0] A2;
+   wire ce_prin;
+   wire Clk;
+   wire [19:0] Ct;
+   wire [2:0] CtrlSub;
+   wire [31:0] dwr;
+   wire [31:0] IM;
+   wire [31:0] MemSal;
+   wire [31:0] Mem_Dat;
+   wire [31:0] Mem_DIr;
+   wire [31:0] OPe;
+   wire [31:0] OP1;
+   wire [31:0] OP2;
+   wire [31:0] O_ALU;
+   wire [31:0] PC_leds;
+   wire [31:0] Selec;
+   wire weMem;
+   wire [31:0] XLXN_2;
+   wire [31:0] XLXN_13;
+   wire [4:0] XLXN_209;
+   wire [31:0] XLXN_210;
+   wire [31:0] XLXN_261;
+   wire [31:0] XLXN_559;
+   wire XLXN_636;
+   wire XLXN_646;
+   wire [31:0] XLXN_680;
+   wire XLXN_709;
+   wire XLXN_724;
+   wire [7:0] XLXN_790;
+   wire [31:0] XLXN_795;
+   wire XLXN_797;
+   wire XLXN_798;
+   wire [31:0] XLXN_806;
+   wire [31:0] XLXN_807;
+   wire [31:0] XLXN_813;
+   wire [4:0] XLXN_826;
+   wire XLXN_842;
+   wire [31:0] XLXN_865;
+   wire [5:0] XLXN_867;
+   wire [7:0] XLXN_873;
+   wire [31:0] XLXN_879;
+   wire [31:0] XLXN_880;
+   wire zero;
+   
+   assign ce_prin = 1;
+   assign XLXN_646 = 1;
+   ARCHIVO_DE_REGISTROS  XLXI_1 (.addRd(XLXN_826[4:0]), 
+                                .addR1(XLXN_209[4:0]), 
+                                .addR2(IM[20:16]), 
+                                .clk(Clk), 
+                                .dwr(dwr[31:0]), 
+                                .wr(Ct[8]), 
+                                .R1(XLXN_210[31:0]), 
+                                .R2(XLXN_2[31:0]));
+   A  XLXI_2 (.ce(Ct[9]), 
+             .clk(Clk), 
+             .D(XLXN_210[31:0]), 
+             .Q(XLXN_13[31:0]));
+   B  XLXI_3 (.ce(Ct[10]), 
+             .clk(Clk), 
+             .D(XLXN_2[31:0]), 
+             .Q(XLXN_680[31:0]));
+   MUX_2_1_5b  XLXI_4 (.IN0(IM[25:21]), 
+                      .IN1(IM[20:16]), 
+                      .sel(Ct[6]), 
+                      .OUT1(XLXN_209[4:0]));
+   MUX_2_1_32b  XLXI_6 (.IN0(XLXN_13[31:0]), 
+                       .IN1(PC_leds[31:0]), 
+                       .sel(Ct[11]), 
+                       .OUT1(OP1[31:0]));
+   ALU  XLXI_7 (.clk(Clk), 
+               .ctr(Ct[18:15]), 
+               .op1(OP1[31:0]), 
+               .op2(OP2[31:0]), 
+               .cero(zero), 
+               .done(), 
+               .r(O_ALU[31:0]));
+   ALU_out  XLXI_8 (.ce(Ct[19]), 
+                   .clk(Clk), 
+                   .D(O_ALU[31:0]), 
+                   .Q(Selec[31:0]));
+   MUX_8_1_32bits  XLXI_9 (.IN0(XLXN_680[31:0]), 
+                          .IN1(IM[31:0]), 
+                          .IN2(IM[31:0]), 
+                          .IN4(XLXN_261[31:0]), 
+                          .IN5(XLXN_559[31:0]), 
+                          .sel(Ct[14:12]), 
+                          .OUT1(OP2[31:0]));
+   MDR  XLXI_11 (.ce(Ct[4]), 
+                .clk(Clk), 
+                .D(MemSal[31:0]), 
+                .Q(XLXN_813[31:0]));
+   IR  XLXI_12 (.ce(Ct[3]), 
+               .clk(Clk), 
+               .D(MemSal[31:0]), 
+               .Q(IM[31:0]));
+   PC  XLXI_43 (.ce(Ct[0]), 
+               .clk(Clk), 
+               .D(XLXN_865[31:0]), 
+               .rst(rst_PC), 
+               .Q(PC_leds[31:0]), 
+               .Q_low(leds[7:0]));
+   EXTENSION_DE_SIGNO  XLXI_44 (.A(IM[15:0]), 
+                               .B(XLXN_559[31:0]));
+   DESPLAZAMIENTO  XLXI_45 (.A(XLXN_559[31:0]), 
+                           .B(XLXN_261[31:0]));
+   OR2  XLXI_50 (.I0(XLXN_724), 
+                .I1(Ct[2]), 
+                .O(weMem));
+   MUX_2_1_32b  XLXI_53 (.IN0(XLXN_680[31:0]), 
+                        .IN1(XLXN_807[31:0]), 
+                        .sel(XLXN_798), 
+                        .OUT1(XLXN_795[31:0]));
+   CONTROL_DISPLAY  XLXI_54 (.ce_prin(ce_prin), 
+                            .clk(Clk2), 
+                            .din(XLXN_880[31:0]), 
+                            .AN(AN[3:0]), 
+                            .seg(seg[7:0]));
+   A  XLXI_62 (.ce(Ct[8]), 
+              .clk(Clk), 
+              .D(dwr[31:0]), 
+              .Q(A2[31:0]));
+   Receptor  XLXI_64 (.clk(Clk), 
+                     .RD(XLXN_709), 
+                     .rst(Rst2), 
+                     .RxD(rxd), 
+                     .DD(XLXN_636), 
+                     .DRx(XLXN_873[7:0]), 
+                     .FE());
+   FSM_Dir  XLXI_67 (.CLK(Clk), 
+                    .DD(XLXN_636), 
+                    .I_Dato(XLXN_873[7:0]), 
+                    .Rst(Rst2), 
+                    .O_Dir(XLXN_807[31:0]), 
+                    .O_Loc(XLXN_790[7:0]), 
+                    .RD(XLXN_709), 
+                    .SeleMux(XLXN_797), 
+                    .we(XLXN_724));
+   FSM_Multi  XLXI_78 (.CLK(Clk), 
+                      .I_Cero(zero), 
+                      .I_F(OPe[5:0]), 
+                      .I_PC(OPe[31:26]), 
+                      .Rst(rst_PC), 
+                      .R_ALU(XLXN_646), 
+                      .R_CIR(XLXN_646), 
+                      .Ctrl(Ct[19:0]), 
+                      .CtrlDir(XLXN_842), 
+                      .CtrlMem(XLXN_867[5:0]), 
+                      .CtrlSub(CtrlSub[2:0]));
+   MUX_2_1_32b  XLXI_80 (.IN0(MemSal[31:0]), 
+                        .IN1(IM[31:0]), 
+                        .sel(XLXN_842), 
+                        .OUT1(OPe[31:0]));
+   MUX_2_1_32b  XLXI_91 (.IN0(Mem_Dat[31:0]), 
+                        .IN1(A2[31:0]), 
+                        .sel(selec), 
+                        .OUT1(XLXN_879[31:0]));
+   Mem_MUSER_MULTICICLO  XLXI_93 (.addrrd(addrrd[31:0]), 
+                                 .addrwr(Mem_DIr[31:0]), 
+                                 .CLK(Clk), 
+                                 .CtrlDat(XLXN_867[5:0]), 
+                                 .Din(XLXN_795[31:0]), 
+                                 .we(weMem), 
+                                 .Dout(MemSal[31:0]), 
+                                 .GPIO1(GPIO1), 
+                                 .GPIO2(GPIO2), 
+                                 .GPIO3(GPIO3), 
+                                 .GPIO4(GPIO4));
+   MUX_2_1_32b  XLXI_94 (.IN0(Selec[31:0]), 
+                        .IN1(PC_leds[31:0]), 
+                        .sel(Ct[1]), 
+                        .OUT1(addrrd[31:0]));
+   MUX_2_1_32b  XLXI_96 (.IN0(Selec[31:0]), 
+                        .IN1(XLXN_806[31:0]), 
+                        .sel(XLXN_798), 
+                        .OUT1(Mem_DIr[31:0]));
+   Ext8to32  XLXI_97 (.din(XLXN_790[7:0]), 
+                     .dout(XLXN_806[31:0]));
+   A  XLXI_98 (.ce(weMem), 
+              .clk(Clk), 
+              .D(XLXN_795[31:0]), 
+              .Q(Mem_Dat[31:0]));
+   INV  XLXI_99 (.I(XLXN_797), 
+                .O(XLXN_798));
+   DivisorReloj  XLXI_100 (.clk_in(Clk2), 
+                          .rst(Rst2), 
+                          .clk_out(Clk));
+   Mux_dwr_MUSER_MULTICICLO  XLXI_114 (.IN0(Selec[31:0]), 
+                                      .IN1(XLXN_813[31:0]), 
+                                      .IN2(PC_leds[31:0]), 
+                                      .Sel1(Ct[5]), 
+                                      .Sel2(CtrlSub[2]), 
+                                      .OUTM(dwr[31:0]));
+   MUX_2_1_32b  XLXI_115 (.IN0(XLXN_210[31:0]), 
+                         .IN1(O_ALU[31:0]), 
+                         .sel(CtrlSub[0]), 
+                         .OUT1(XLXN_865[31:0]));
+   Mux_addRd_MUSER_MULTICICLO  XLXI_116 (.IN0(IM[20:16]), 
+                                        .IN1(IM[15:11]), 
+                                        .Sel1(Ct[7]), 
+                                        .Sel2(CtrlSub[1]), 
+                                        .OUTM(XLXN_826[4:0]));
+   MUX_2_1_32b  XLXI_119 (.IN0(IM[31:0]), 
+                         .IN1(XLXN_879[31:0]), 
+                         .sel(Selec2), 
+                         .OUT1(XLXN_880[31:0]));
+endmodule

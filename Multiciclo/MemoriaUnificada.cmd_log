@@ -1,0 +1,6 @@
+vhdtdtfi -lib work MemCodigo.vhd -prj Multiciclo -o MemoriaUnificada.spl -module MemoriaUnificada -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 MemoriaUnificada.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoriaUnificada.sym 
+vhdtdtfi -lib work MemCodigo.vhd -prj Multiciclo -o MemoriaUnificada.spl -module MemoriaUnificada -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 MemoriaUnificada.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoriaUnificada.sym 
+vhdtdtfi -lib work MemCodigo.vhd -prj Multiciclo -o MemoriaUnificada.spl -module MemoriaUnificada -template C:/Xilinx/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family spartan6 MemoriaUnificada.spl D:/Documentos/MEOSIA/Segundo/AC/Multiciclo/MemoriaUnificada.sym 
